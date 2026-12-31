@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="mdui-theme-light"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bosise Ƶboct</title>
+  <meta name="description" content="Bosise Ƶboct —— 首页">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236750A4'/%3E%3Ctext x='16' y='22' font-size='18' font-family='sans-serif' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./assets/mdui/mdui.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body style="padding-top: 64px;">
+  <mdui-top-app-bar class="top-bar" scroll-behavior="elevate" variant="small">
+    <mdui-top-app-bar-title class="brand">Bosise Ƶboct</mdui-top-app-bar-title>
+    <nav class="top-bar__nav">
+      <a class="nav-link is-active" href="./index.html">
+        <mdui-ripple></mdui-ripple>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3zm5 15h-2v-6H9v6H7v-7.81l5-4.5 5 4.5V18z"></path><path d="M7 10.19V18h2v-6h6v6h2v-7.81l-5-4.5z" opacity=".3"></path></svg>
+        Home
+      </a>
+      <button class="nav-link" type="button" id="about-open">
+        <mdui-ripple></mdui-ripple>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4c-4.41 0-8 3.59-8 8s3.59 8 8 8 8-3.59 8-8-3.59-8-8-8zm1 13h-2v-6h2v6zm0-8h-2V7h2v2z" opacity=".3"></path><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"></path></svg>
+        About
+      </button>
+      <button class="theme-toggle" type="button" aria-label="切换明暗模式">
+        <mdui-ripple></mdui-ripple>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.37 5.51A7.35 7.35 0 0 0 9.1 7.5c0 4.08 3.32 7.4 7.4 7.4.68 0 1.35-.09 1.99-.27A7.014 7.014 0 0 1 12 19c-3.86 0-7-3.14-7-7 0-2.93 1.81-5.45 4.37-6.49z" opacity=".3"></path><path d="M9.37 5.51A7.35 7.35 0 0 0 9.1 7.5c0 4.08 3.32 7.4 7.4 7.4.68 0 1.35-.09 1.99-.27A7.014 7.014 0 0 1 12 19c-3.86 0-7-3.14-7-7 0-2.93 1.81-5.45 4.37-6.49zM12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"></path></svg>
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" opacity=".3"></circle><path d="M12 9c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3m0-2c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0a.996.996 0 0 0 0-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"></path></svg>
+      </button>
+    </nav>
+  </mdui-top-app-bar>
+
+  <main class="page">
+    <section class="intro" aria-label="简介">
+      <p class="intro__text">总而言之，这里是Bosise文学，感谢您的查阅。</p>
+    </section>
+
+    <mdui-divider class="page-divider"></mdui-divider>
+
+    <p class="notice-label">Bosise News</p>
+    <section class="notice" id="notice-latest" aria-label="最新公告">
+      <mdui-card class="notice-card" variant="elevated" clickable="" role="button" tabindex="0" data-id="2026-12-26-neiw">
+        <div class="notice-card__body">
+          <div class="notice-card__head">
+            <mdui-badge class="notice-card__badge" variant="large">Latest</mdui-badge>
+            <h2 class="notice-card__title">Bosise Ƶboct Neiɏw!</h2>
+            <span class="notice-card__date">2026.12.26</span>
+          </div>
+          <p class="notice-card__snippet">ƶfxŧɍᴍost, Ŧ Lsk postsblt. we nas post a ƀsŧŦՑ sposkt. rop ɴoxƶŧno. lostment ƶʟop text <a href="https://bosise-zboct.github.io/">https://bosise-zboct.github.io/</a>. Ŧtst peont spant camstalnɍɏly!</p>
+        </div>
+      </mdui-card>
+      <div class="notice__more"><mdui-button variant="text" data-more="" name="" value="" type="button">更多</mdui-button></div></section>
+  </main>
+
+  <mdui-dialog id="notice-dialog" close-on-esc="" close-on-overlay-click=""></mdui-dialog>
+
+  <mdui-dialog id="about-dialog" close-on-esc close-on-overlay-click>
+    <span slot="headline">关于</span>
+    <!--Markdown之正文-->
+    <div class="dialog-body dialog-body--center">
+      <div id="about-body">**Bosise ƶboct moɍlz kƶskƶ**
+**moɍlz kƶLps:** Rxƶfɏonuse
+**ɏocpct:** *woɍld piƶs ɴlnose rospƶ*
+**piƶs mons kƶskƶ:** ƶxpd, Lixdɍck, monkƶ, RoɴLdo, Kven·ɍspstʟty
+**tɏotk  ɏocpct:** *piƶs·ƶof·αꞙsᴍt*, *Dpƶq piƶs Lpost*</div>
+    </div>
+
+    <p class="about-dev">Developed &amp; Designed by</p>
+
+    <mdui-card class="about-author" variant="filled" clickable="" tabindex="0">
+      <mdui-ripple></mdui-ripple>
+      <div class="about-author__body">
+        <img class="about-author__avatar" src="./assets/images/avatar.gif" alt="fwork.rame)">
+        <span class="about-author__name">fwork.rame)</span>
+      </div>
+    </mdui-card>
+
+    <mdui-button slot="action" variant="text" id="about-close" name="" value="" type="button">关闭</mdui-button>
+  </mdui-dialog>
+
+  <script src="./assets/mdui/mdui.global.js"></script>
+  <script src="./assets/js/marked.umd.js"></script>
+  <script src="./assets/js/notices.js?v=2"></script>
+  <script src="./assets/js/home.js?v=2"></script>
+
+
+
+
+</body></html>
